@@ -10,4 +10,4 @@
 </div>
 
 Windows tray utility forcing high-quality LDAC and aptX HD codecs on Bluetooth headphones
-   
+    
